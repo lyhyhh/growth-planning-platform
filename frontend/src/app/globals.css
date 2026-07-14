@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+/* ─── MiMo 风格主题配色 ───────────────────────────── */
+
+:root {
+  --background: #faf9f7;
+  --foreground: #1a1a1a;
+  --muted: #8b8b8b;
+  --border: #e8e6e1;
+  --card: #ffffff;
+  --card-hover: #f5f4f0;
+  --accent: #ff6a00;
+  --accent-light: #fff0e0;
+  --accent-dark: #e05e00;
+  --warm-gray-50: #faf9f7;
+  --warm-gray-100: #f5f4f0;
+  --warm-gray-200: #e8e6e1;
+  --warm-gray-300: #d4d0c8;
+  --warm-gray-400: #a8a39a;
+  --warm-gray-500: #8b8780;
+  --warm-gray-600: #6b6760;
+  --warm-gray-700: #4a4742;
+  --warm-gray-800: #2e2c28;
+  --warm-gray-900: #1a1917;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-card: var(--card);
+  --color-card-hover: var(--card-hover);
+  --color-accent: var(--accent);
+  --color-accent-light: var(--accent-light);
+  --color-accent-dark: var(--accent-dark);
+  --color-warm-50: var(--warm-gray-50);
+  --color-warm-100: var(--warm-gray-100);
+  --color-warm-200: var(--warm-gray-200);
+  --color-warm-300: var(--warm-gray-300);
+  --color-warm-400: var(--warm-gray-400);
+  --color-warm-500: var(--warm-gray-500);
+  --color-warm-600: var(--warm-gray-600);
+  --color-warm-700: var(--warm-gray-700);
+  --color-warm-800: var(--warm-gray-800);
+  --color-warm-900: var(--warm-gray-900);
+  --font-sans: "Inter", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+}
+
+/* ─── 全局样式 ───────────────────────────────────── */
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* 选中颜色 */
+::selection {
+  background: var(--accent-light);
+  color: var(--accent-dark);
+}
+
+/* 滚动条 */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--warm-gray-300);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--warm-gray-400);
+}
